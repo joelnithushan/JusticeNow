@@ -34,13 +34,13 @@
     "test:all": "npm run lint && npm run test && npm run test:e2e"
   },
   "devDependencies": {
-    "@axe-core/playwright": "^4.10.1",
-    "@playwright/test": "^1.63.0",
-    "concurrently": "^10.0.5",
+    "@axe-core/playwright": "^4.14.1",
+    "@playwright/test": "^1.65.1",
+    "concurrently": "^10.0.7",
     "eslint": "^8.57.1",
-    "eslint-config-prettier": "^10.1.8",
+    "eslint-config-prettier": "^10.1.9",
     "eslint-plugin-react": "^7.37.3",
     "eslint-plugin-react-hooks": "^7.1.1",
-    "prettier": "^3.9.9"
+    "prettier": "^3.10.1"
   }
 }
